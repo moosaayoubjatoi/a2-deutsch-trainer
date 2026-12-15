@@ -4,6 +4,8 @@ A vocabulary trainer for the German **A2** level (Goethe). It is built from my o
 to my [A1 Deutsch Trainer](https://github.com/moosaayoubjatoi/a1-deutsch-trainer). It works a bit like Duolingo, but it is
 focused on remembering words **quickly**: every answer is timed.
 
+**Live:** https://mj-a2-deutsch.vercel.app
+
 ## What it does
 
 - **964 entries** in 10 topic lessons: jobs, personal details, free time, weather, health, travel & traffic,
