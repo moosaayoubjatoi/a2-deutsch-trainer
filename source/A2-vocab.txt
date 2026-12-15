@@ -1,0 +1,984 @@
+# format: type|article|German|meaning|note|tip   (all meanings and notes in English; the original notes are in A2-vocab-original-notes.txt)
+# Pair lines (Word Opposites / Word Synonyms):  x|pos|artA|German A|meaning A|artB|German B|meaning B|note   (x = opposites, y = synonyms; pos n/v/a/o)
+# Tip starting with "Plural" marks a plural noun (not used in the der/die/das drill).
+#7|Die Berufe
+n|der|Arzt|doctor (male)||
+n|die|Ärztin|doctor (female)||
+n|der|Koch|cook / chef (male)||
+n|die|Köchin|cook / chef (female)||
+n|der|Bäcker|baker (male)||
+n|die|Bäckerin|baker (female)||
+n|der|Soldat|soldier (male)||
+n|die|Soldatin|soldier (female)||
+n|der|Polizist|police officer (male)||
+n|die|Polizistin|police officer (female)||
+n|der|Busfahrer|bus driver (male)||
+n|die|Busfahrerin|bus driver (female)||
+n|der|Friseur|hairdresser (male)||
+n|die|Friseurin|hairdresser (female)||
+n|der|Maler|painter (male)||
+n|die|Malerin|painter (female)||
+n|der|Lehrer|teacher (male)||
+n|die|Lehrerin|teacher (female)||
+n|der|Verkäufer|salesman / shop assistant (male)||
+n|die|Verkäuferin|saleswoman / shop assistant (female)||
+n|der|Sänger|singer (male)||
+n|die|Sängerin|singer (female)||
+n|der|Tänzer|dancer (male)||
+n|die|Tänzerin|dancer (female)||
+n|der|Schauspieler|actor||
+n|die|Schauspielerin|actress||The screenshot shows "Schauspieler" in the Die column – the female form is Schauspielerin.
+n|der|Moderator|host / presenter (male)|Radiomoderator = radio presenter|
+n|die|Moderatorin|host / presenter (female)||
+n|der|Journalist|journalist (male)||
+n|die|Journalistin|journalist (female)||
+n|der|Geschäftsmann|businessman||
+n|die|Geschäftsfrau|businesswoman||
+n|der|Putzmann|cleaner (male)||
+n|die|Putzfrau|cleaner (female)||
+n|der|Bankkaufmann|bank clerk / banker (male)||
+n|die|Bankkauffrau|bank clerk / banker (female)||
+n|der|Krankenpfleger|nurse (male)||
+n|die|Krankenschwester|nurse (female)||
+n|der|Kunde|customer (male)||
+n|die|Kundin|customer (female)||
+n|der|Fotograf|photographer (male)||
+n|die|Fotografin|photographer (female)||
+n|der|Architekt|architect (male)||
+n|die|Architektin|architect (female)||
+n|der|Ingenieur|engineer (male)||
+n|die|Ingenieurin|engineer (female)||
+n|der|Briefträger/Postmann|postman||
+n|die|Briefträgerin|postwoman||
+n|der|Künstler|artist (male)||
+n|die|Künstlerin|artist (female)||
+n|der|Elektriker|electrician (male)||
+n|die|Elektrikerin|electrician (female)||
+n|der|Gärtner|gardener (male)||
+n|die|Gärtnerin|gardener (female)||
+n|der|Bauarbeiter|construction worker (male)||
+n|die|Bauarbeiterin|construction worker (female)||
+n|der|Automechaniker|car mechanic (male)||
+n|die|Automechanikerin|car mechanic (female)||
+n|der|Pilot|pilot (male)||
+n|die|Pilotin|pilot (female)||
+n|der|Kassierer|cashier (male)||
+n|die|Kassiererin|cashier (female)||
+n|der|Student|university student (male)||
+n|die|Studentin|university student (female)||
+n|der|Schüler|pupil / school student (male)||
+n|die|Schülerin|pupil / school student (female)||
+n|der|Rechtsanwalt|lawyer (male)|Short form: RA. Anwalt = lawyer|
+n|die|Rechtsanwältin|lawyer (female)||
+n|der|Landwirt|farmer (male)||
+n|die|Landwirtin|farmer (female)||
+n|der|Sammler|collector (male)||
+n|die|Sammlerin|collector (female)||
+n|der|Tischler|carpenter / joiner (male)||
+n|die|Tischlerin|carpenter / joiner (female)||
+n|der|Gemüsehändler|greengrocer / vegetable seller (male)||
+n|die|Gemüsehändlerin|greengrocer / vegetable seller (female)||
+n|der|Obsthändler|fruit seller (male)||
+n|die|Obsthändlerin|fruit seller (female)||
+n|der|Sekretär|secretary (male)||
+n|die|Sekretärin|secretary (female)||
+n|der|Mitarbeiter/Kollege|co-worker / colleague (male)||Mitarbeiter = employee / staff member, Kollege = colleague
+n|die|Mitarbeiterin/Kollegin|co-worker / colleague (female)||
+n|der|Wissenschaftler|scientist / researcher (male)|die Wissenschaft = science|
+n|die|Wissenschaftlerin|scientist / researcher (female)||
+n|der|Absender|sender (male)||
+n|die|Absenderin|sender (female)||
+n|der|Empfänger|recipient / receiver (male)||
+n|die|Empfängerin|recipient / receiver (female)||
+n|der|Handwerker|craftsman / tradesman||
+n|die|Handwerkerin|craftswoman / tradeswoman||
+n|der|Detektiv|detective (male)||
+n|die|Detektivin|detective (female)||
+n|der|Helfer|helper (male)||
+n|die|Helferin|helper (female)||
+n|der|Uhrmacher|watchmaker (male)||
+n|die|Uhrmacherin|watchmaker (female)||
+n|der|Chef|boss (male)||
+n|die|Chefin|boss (female)||
+n|der|Dieb|thief (male)||
+n|die|Diebin|thief (female)||
+#8|Personal Details
+n|der|Vorname|first name||
+n|der|Nachname|last name / surname||
+n|der|Familienname|family name / surname||
+n|der|Mann|man / husband||
+n|der|Junge|boy||
+n|die|Straße|street||
+n|die|Stadt|city / town||
+n|die|Frau|woman / wife / Mrs||
+n|die|Ehefrau|wife||
+n|die|Hochzeit|wedding||die Heirat = marriage
+n|das|Handy|mobile phone||
+n|das|Telefon|telephone||
+n|das|Dorf|village||
+n|das|Land|country||
+n|das|Ausland|abroad / foreign countries|Ich lebe im Ausland. = I live abroad.|
+n|das|Mädchen|girl||
+n|der|Vater/Vati|father / dad|Vati = nickname for Vater|
+n|der|Großvater/Opa|grandfather / grandpa|Opa = nickname for Großvater|
+n|der|Sohn|son||
+n|der|Bruder|brother||
+n|der|Freund|friend / boyfriend (male)||
+n|die|Mutter/Mutti|mother / mum|Mutti = nickname for Mutter|
+n|die|Großmutter/Oma|grandmother / grandma|Oma = nickname for Großmutter|
+n|die|Tochter|daughter||
+n|die|Schwester|sister||
+n|die|Freundin|friend / girlfriend (female)||
+n|das|Kind|child / kid||
+n|das|Enkelkind|grandchild||
+n|der|Platz|place / square / seat||
+n|der|Wohnort|place of residence||
+n|der|Geburtsort|place of birth||
+n|der|Geburtstag|birthday||
+n|der|Familienstand|marital status||
+n|die|Vorwahl|dialling code (area / country code)||
+n|die|Postleitzahl|postcode / ZIP code||
+n|die|Nummer|number||
+n|die|Hausnummer|house number||
+n|die|Handynummer|mobile number||
+n|das|Geschlecht|gender / sex||
+n|das|Formular|form (to fill in)||
+n|das|Datum|date||
+n|das|Geburtsdatum|date of birth||
+n|das|Heiratsdatum|date of marriage||
+n|der|Ausweis|ID card||
+n|der|Pass/Reisepass|passport||
+n|der|Kindergarten|kindergarten / nursery school||
+n|der|Führerschein|driving licence||
+n|der|Aufenthaltstitel|residence permit||
+n|die|Größe|height / size|On a form: Größe = (body) height. For clothes: Größe = size.|
+n|die|Anschrift|address||
+n|die|Unterschrift|signature||
+n|die|Krankenversicherung|health insurance||
+n|die|Staatsangehörigkeit|nationality / citizenship||
+n|die|Eltern|parents||Plural only
+n|die|Großeltern|grandparents||Plural only
+n|die|Geschwister|siblings||Plural
+n|die|Bekannten|acquaintances (people you know)|ein Bekannter / eine Bekannte = an acquaintance|Plural
+n|die|Verwandten|relatives|ein Verwandter / eine Verwandte = a relative|Plural
+n|die|Jugendlichen|young people / teenagers|ein Jugendlicher = a young person|Plural
+n|die|Erwachsenen|adults / grown-ups|ein Erwachsener = an adult|Plural
+v||heißen|to be called|Wie heißen Sie? = What is your name? (word for word: How are you called?)|
+v||leben|to live (be alive / live somewhere)||
+v||wohnen|to live / to reside (in a place)|Use wohnen for where you live: Ich wohne in Lemgo.|
+v||erreichen|to reach / to get hold of (someone)|Sie erreichen mich per E-Mail oder Telefon. = You can reach me by email or phone.|
+v||telefonieren|to (make a) phone call||
+v||arbeiten|to work||
+v||heiraten|to marry / to get married||
+v||herkommen|to come (here) / to come from|Wo kommen Sie her? – Ich komme aus Pakistan.|
+v||unterschreiben|to sign||
+v||buchstabieren|to spell (out)||
+a||ledig|single (not married)||
+a||verheiratet|married||
+a||getrennt|separated / separate||
+a||geschieden|divorced||
+a||verwitwet|widowed||
+a||verliebt|in love||
+a||glücklich|happy||
+a||sympathisch|likeable / nice||
+a||geboren|born||
+a||erreichbar|reachable / available||
+a||männlich|male / masculine||
+a||weiblich|female / feminine||
+a||divers|diverse (third gender option on forms)||
+a||beruflich|professional / for work||
+a||telefonisch|by phone / by telephone||
+p||verliebt sein|to be in love||
+p||getrennt leben/sein|to live apart / to be separated||
+p||geschieden sein|to be divorced||
+p||verwitwet sein|to be widowed||
+p||glücklich verheiratet sein|to be happily married||
+p||per SMS schicken|to send by text message||
+p||per Post schicken|to send by post||
+p||per E-Mail schicken|to send by email||
+p||ein Formular ausfüllen|to fill in a form||
+p||ein Formular unterschreiben|to sign a form||
+#9|Freizeit
+n|der|Spaß|fun||
+n|der|Film|film / movie||
+n|der|Fußball|football||
+n|der|Ausflug|trip / outing||
+n|der|Fernseher|TV (set)||
+n|die|Freizeit|free time / leisure||
+n|die|Musik|music||
+n|die|Gitarre|guitar||
+n|die|CD/DVD|CD / DVD||
+n|die|Zeitung|newspaper||
+n|das|Hobby|hobby||
+n|das|Radio|radio||
+n|das|Fest|festival / party / celebration||
+n|das|Kino|cinema||
+n|das|Theater|theatre||
+n|der|Urlaub|holiday / vacation||
+n|der|Computer|computer||
+n|der|Spieler|player||
+n|der|Tanzkurs|dance course / dance class||
+n|der|Spaziergang|walk / stroll|einen Spaziergang machen = to go for a walk|
+n|die|Kneipe|pub / bar||
+n|die|Party/Feier|party / celebration||
+n|die|Disko/Disco|disco / club||
+n|die|Anmeldung|registration / sign-up||
+n|die|Ausstellung|exhibition||
+n|das|Ticket|ticket||
+n|das|Fahrrad|bicycle||
+n|das|Spiel|game / match||
+n|das|Café|café||
+n|das|Segel|sail|You go sailing with a sail (segeln = to sail).|
+n|der|Bedarf|need / demand||
+n|der|Wintersport|winter sport||
+n|der|Spielplatz|playground||
+n|der|Club/Verein|club / association||
+n|der|Flohmarkt|flea market|A market where you find second-hand things.|
+n|die|Einladung|invitation||
+n|die|Erholung|rest / relaxation / recovery||
+n|die|Schifffahrt|boat trip / shipping||
+n|die|Ermäßigung|discount / reduction|For example for students or children.|
+n|die|Eintrittskarte|(entry) ticket||
+n|das|Training|training||
+n|das|Reiten|(horse) riding||
+n|das|Campingbett|camp bed||
+n|das|Wandern|hiking||
+n|das|Schwimmbad|swimming pool||
+v||spielen|to play||
+v||wandern|to hike||
+v||schwimmen|to swim||
+v||fernsehen|to watch TV||
+v||tanzen|to dance||
+v||singen|to sing||
+v||leihen|to lend / to borrow|Kannst du mir das leihen? = Can you lend me that? · Ich leihe mir ein Buch. = I borrow a book.|
+v||grillen|to grill / to have a barbecue||
+v||treffen|to meet||
+v||feiern|to celebrate / to party||
+v||ausgehen|to go out||
+v||anmelden|to register / to sign up||
+v||üben|to practise||
+v||nähen|to sew||
+v||basteln|to do crafts / to make things by hand||
+v||sammeln|to collect||
+v||sich erholen|to rest / to relax / to recover||
+v||fotografieren|to take photos||
+v||fliegen|to fly||
+v||mitkommen|to come along||
+v||mitmachen|to join in / to take part||
+v||mitnehmen|to take along||
+v||aufpassen|to pay attention / to be careful / to look after|auf Kinder aufpassen = to look after children|
+v||genießen|to enjoy||
+v||verbringen|to spend (time)|Zeit verbringen = to spend time|
+v||anfangen|to start / to begin||
+v||teilnehmen|to take part / to participate||
+v||unternehmen|to do (an activity) / to undertake|Was unternehmen wir heute? = What shall we do today?|Not "company": das Unternehmen (noun) = company.
+v||spazieren gehen|to go for a walk||
+v||sich unterhalten|to talk / to chat||
+a||toll|great||
+a||fit|fit||
+a||aktiv|active||
+a||sportlich|sporty / athletic||
+a||lustig|funny||
+a||wirklich|really / real||
+a||echt|real / genuine (also: really)||
+a||cool|cool||
+a||geil|awesome (slang)||Very informal – don't use it in formal situations.
+a||endlich|finally / at last||
+a||spannend|exciting||
+a||erholsam|relaxing / restful||
+a||interessant|interesting||
+a||langweilig|boring||
+a||gebucht|booked||
+a||reserviert|reserved||
+a||dringend|urgent||
+a||anstrengend|exhausting / tiring||
+#10|Wetter
+# Umwelt (environment), Wetter (weather)
+n|der|Norden|north||
+n|der|Süden|south||
+n|der|Osten|east||
+n|der|Westen|west||
+n|der|Wind|wind||
+n|die|Natur|nature||
+n|die|Erde|earth / soil||
+n|die|Umwelt|environment||
+n|die|Temperatur|temperature||
+n|die|Luft|air||
+n|das|Eis|ice / ice cream||
+n|der|Grad|degree (temperature)|Heute sind es 20 Grad. = It is 20 degrees today.|The screenshot puts it under Das – the usual article is der Grad.
+n|das|Klima|climate||
+n|das|Gewitter|thunderstorm||
+n|der|Nebel|fog||
+n|der|Wald|forest / woods||
+n|der|Sturm|storm||
+n|der|Schnee|snow||
+n|der|Niederschlag|precipitation (rain / snow)||
+n|die|Energie|energy||
+n|die|Windkraft|wind power||
+n|die|Windkraftanlage|wind turbine||
+n|die|Klimaanlage|air conditioning (AC)||
+n|die|Landschaft|landscape / scenery||
+n|das|Wetter|weather||
+n|das|Unwetter|severe weather / storm||
+n|das|Bilderbuchwetter|perfect weather|Word for word: picture-book weather|
+n|das|Thermometer|thermometer||
+n|das|Plastik|plastic||
+n|der|Vogel|bird||
+n|der|Regenbogen|rainbow||
+n|der|Müll/Abfall|rubbish / waste||
+n|der|Biomüll|organic waste (fruit and vegetable scraps)||
+n|der|Schadstoff|pollutant / harmful substance||
+n|die|Blume|flower||
+n|die|Rose|rose||
+n|die|Pflanze|plant||
+n|die|Mülltrennung|waste separation (sorting rubbish)||
+n|die|Mülltonne|rubbish bin / dustbin||
+n|die|Pfandflasche|deposit bottle|A bottle you take back to the shop to get your deposit (Pfand) back.|
+n|das|Rind|cow / cattle||
+n|das|Schwein|pig||
+n|das|Recycling|recycling||
+n|das|Altglas|used glass (for recycling)||
+n|das|Altpapier|waste paper (for recycling)||
+n|der|Strand|beach||
+n|der|Blitz|lightning|der Donner = thunder|
+n|der|Klimawandel|climate change||
+n|der|Umweltschutz|environmental protection||
+n|der|Wetterbericht|weather report||
+n|die|Gesundheit|health||
+n|die|Verschmutzung|pollution||
+n|die|Geschwindigkeit|speed||
+n|die|Wettervoraussage|weather forecast||
+n|die|Wetteränderung|change in the weather||
+v||regnen|to rain||
+v||scheinen|to shine / to seem|Die Sonne scheint. = The sun is shining.|
+v||schneien|to snow||
+v||bewölken|to cloud over|Es bewölkt sich. = It is clouding over.|
+v||blitzen|to flash (lightning)|Es blitzt. = There is lightning.|
+v||donnern|to thunder||
+v||liegen|to lie / to be (located)||
+v||messen|to measure||
+v||fallen|to fall||
+v||steigen|to rise / to climb||
+v||sammeln|to collect||
+v||schützen|to protect||
+v||belasten|to burden / to put a strain on|die Umwelt belasten = to harm the environment · ein Konto belasten = to debit an account|
+v||trennen|to separate||
+v||entsorgen|to dispose of||
+v||verschmutzen|to pollute / to make dirty||
+v||erwarten|to expect||
+a||sonnig|sunny||
+a||windig|windy||
+a||neblig|foggy||
+a||nass|wet||
+a||bewölkt|cloudy||
+a||bedeckt|covered / overcast (sky)||
+a||eisig|icy||
+a||kühler|cooler||
+a||wärmer|warmer||
+a||trocken|dry||
+a||giftig|poisonous / toxic||
+a||schädlich|harmful||
+a||maximal|maximum / at most||
+a||normal|normal||
+a||merkbar|noticeable||
+a||überwiegend|mainly / predominantly||
+a||umweltbewusst|environmentally conscious||
+a||umweltfreundlich|environmentally friendly||
+#11|Gesundheit
+n|der|Kinderarzt|paediatrician / children's doctor||
+n|der|Zahnarzt|dentist||
+n|der|Augenarzt|eye doctor / ophthalmologist||
+n|der|HNO-Arzt|ENT doctor (ear, nose and throat)|HNO = Hals, Nasen, Ohren|
+n|die|Praxis|(doctor's) practice / surgery||
+n|die|Apotheke|pharmacy / chemist's||
+n|die|Kontrolle|check / inspection / control||
+n|die|Operation|operation / surgery|Short form: die OP|
+n|die|Untersuchung|(medical) examination / check-up||
+n|das|Kopfweh|headache|Kopfschmerzen = headache too. Weh / Schmerzen = pain|
+n|das|Befinden|(state of) health / how someone feels|Wie ist Ihr Befinden? = How are you feeling?|
+n|das|Ärztehaus|medical centre (building with several doctors)||
+n|das|Krankenhaus|hospital||
+n|das|Gesundheitszentrum|health centre||
+n|der|Unfall|accident||
+n|der|Stress|stress||
+n|der|Husten|cough||
+n|der|Hustensaft|cough syrup||
+n|der|Schnupfen|runny nose / head cold||
+n|die|Medizin|medicine||
+n|die|Tablette|tablet / pill||
+n|die|Erkältung|cold (illness)||
+n|die|Orthopädie|orthopaedics||
+n|die|Physiotherapie|physiotherapy||
+n|das|Fieber|fever / temperature||
+n|das|Niesen|sneezing||
+n|das|Schild|sign / (name) plate||
+n|das|Rezept|prescription / recipe|beim Arzt = prescription, in der Küche = recipe|
+n|das|Medikament|medication / medicine||
+n|die|Augen|eyes||Plural – singular: das Auge
+n|die|Lippen|lips||Plural – singular: die Lippe
+n|die|Ohren|ears||Plural – singular: das Ohr
+n|die|Hände|hands||Plural – singular: die Hand
+n|die|Arme|arms||Plural – singular: der Arm
+n|die|Füße|feet||Plural – singular: der Fuß
+n|die|Beine|legs||Plural – singular: das Bein
+n|die|Finger|fingers||Plural – singular: der Finger
+n|die|Nägel|nails||Plural – singular: der Nagel
+n|die|Zähne|teeth||Plural – singular: der Zahn
+n|die|Haare|hair||Plural – singular: das Haar
+n|die|Zellen|cells||Plural – singular: die Zelle
+n|die|Nieren|kidneys||Plural – singular: die Niere
+n|die|Lungen|lungs||Plural – singular: die Lunge
+n|die|Schultern|shoulders||Plural – singular: die Schulter
+v||laufen|to run / to walk||
+v||joggen|to jog||
+v||wehtun|to hurt|Mein Kopf tut weh. = My head hurts.|
+v||bewegen|to move|sich bewegen = to move / to get exercise|
+v||pflegen|to look after / to care for / to nurse||
+v||vertreten|to represent / to stand in for (someone)||
+v||verletzen|to injure / to hurt||
+v||ernähren|to feed / to nourish|sich gesund ernähren = to eat healthily|
+v||einnehmen|to take (medicine)|Tabletten einnehmen = to take tablets|
+v||überweisen|to transfer (money) / to refer (a patient)|Der Arzt überweist mich zum Facharzt. = The doctor refers me to a specialist.|
+v||untersuchen|to examine||
+v||versichern|to insure||
+v||sich wenden|to turn to (someone for help)|sich an den Arzt wenden = to turn to / consult the doctor|
+v||sich ausruhen|to rest||
+v||sich verletzen|to hurt oneself / to get injured||
+v||sich wohl fühlen|to feel well / to feel comfortable||
+v||sich schlecht fühlen|to feel ill / to feel bad||
+a||hoch|high||
+a||stark|strong||
+a||bereit|ready||
+a||ärztlich|medical (from a doctor)||
+a||täglich|daily||
+a||wöchentlich|weekly||
+a||besser|better||
+a||verletzt|injured||
+a||erkältet|having a cold||
+a||versichert|insured||
+a||angesteckt|infected||
+a||betroffen|affected||
+a||erfolglos|unsuccessful|der Erfolg = success|
+a||erfolgreich|successful||
+a||plötzlich|suddenly / sudden||
+a||schmerzlos|painless||
+a||schmerzhaft|painful||
+a||schwindelig|dizzy||
+p||ins Bett gehen|to go to bed||
+p||im Bett liegen|to lie in bed||
+p||Fieber haben|to have a fever||
+p||zum Arzt gehen|to go to the doctor||
+p||einen Unfall haben|to have an accident||
+p||ein Medikament nehmen|to take a medicine||
+p||einen Termin vereinbaren|to make an appointment||
+p||einen Termin verschieben|to postpone / reschedule an appointment||
+p||krank sein|to be ill||
+p||erkältet sein|to have a cold||
+p||gesund/fit sein|to be healthy / fit||
+p||krankgeschrieben sein|to be on sick leave (signed off by a doctor)||
+p||einen Rat geben|to give advice||
+p||erste Hilfe leisten|to give first aid||
+p||Gute Erholung!|Get well soon! / Have a good rest!||
+#12|Reisen & Verkehr
+n|der|Helm|helmet||
+n|der|Radweg|cycle path / bike lane||
+n|der|Parkplatz|car park / parking space||
+n|der|Nahverkehr|local transport||
+n|der|Fernverkehr|long-distance transport||
+n|die|Station|station / stop||
+n|die|Fahrt|journey / ride / trip||
+n|die|Tankstelle|petrol station / gas station||
+n|die|Werkstatt|(car repair) garage / workshop||
+n|die|Gültigkeit|validity||
+n|das|Öl|oil||
+n|das|Benzin|petrol / gasoline||
+n|das|Parkhaus|multi-storey car park / parking garage||
+n|das|Licht|light||
+n|das|Elektroauto|electric car||
+n|der|Bahnsteig|(train) platform||
+n|der|Reifen|tyre / tire||
+n|der|Fahrschein|ticket (bus / train)||
+n|der|Fußgänger|pedestrian||
+n|die|Ampel|traffic light||
+n|die|Baustelle|construction site / roadworks||
+n|die|Autobahn|motorway / highway||
+n|die|Fahrkarte|ticket (bus / train)||
+n|die|Monatskarte|monthly ticket / monthly pass||
+n|das|Gleis|track / platform (number)|Der Zug fährt von Gleis 3. = The train leaves from platform 3.|
+n|das|Schiff|ship||
+n|das|Motorrad|motorbike / motorcycle||
+n|das|Parkplatzproblem|parking problem||
+n|das|Frostschutzmittel|antifreeze||
+n|der|Vorteil|advantage||
+n|der|Nachteil|disadvantage||
+n|der|Platten|flat tyre||
+n|der|Ölwechsel|oil change||
+n|der|Strafzettel|(parking / speeding) ticket / fine||
+n|die|Verspätung|delay||
+n|die|Gesellschaft|society / company|in guter Gesellschaft = in good company|
+n|die|Fahrradtour|bike tour||
+n|die|Autoversicherung|car insurance||
+n|das|Skifahren|skiing||
+n|das|Altstadtfest|old town festival||
+n|das|Hotelangebot|hotel offer||
+n|das|Verkehrsschild|traffic sign / road sign||
+v||ziehen|to pull||
+v||halten|to stop / to hold||
+v||benutzen|to use||
+v||verpassen|to miss (a train, bus …)||
+v||wechseln|to change||
+v||tanken|to fill up (with petrol)||
+v||bremsen|to brake||
+v||finanzieren|to finance||
+v||reservieren|to reserve / to book||
+v||kontrollieren|to check / to inspect||
+v||gestalten|to design / to arrange||
+v||abstellen|to park / to put down / to switch off|das Fahrrad abstellen = to park the bike|
+v||sich beeilen|to hurry (up)||
+v||vorbeigehen|to go past / to pass by||
+v||vorbeikommen|to come by / to drop in||
+a||weit|far / wide||
+a||entfernt|away / distant|5 km entfernt = 5 km away|
+a||pünktlich|punctual / on time||
+a||preiswert|good value / inexpensive||
+a||angenehm|pleasant||
+a||unangenehm|unpleasant||
+a||gültig|valid||
+a||wählbar|selectable / available to choose||
+a||buchbar|bookable||
+a||gebraucht|used / second-hand||
+a||öffentlich|public||
+a||wunderschön|wonderful / beautiful||
+a||vorhanden|available / present||
+a||vorsichtig|careful||
+a||gefährlich|dangerous||
+a||unabhängig|independent||
+a||landschaftlich|scenic / regarding the landscape||
+a||übertragbar|transferable|Das Ticket ist übertragbar. = Someone else may use the ticket.|
+p||das Leben retten|to save a life||
+p||einen Helm tragen|to wear a helmet||
+p||zum Bahnsteig gehen|to go to the platform||
+p||einen Rundgang machen|to take a tour / to walk around||
+p||einen Parkschein ziehen|to get a parking ticket (from the machine)||
+p||einen Strafzettel bekommen|to get a (parking) fine||
+p||eine Reservierung stornieren|to cancel a reservation||
+p||eine Reservierung umbuchen|to change a reservation||
+p||die Polizei rufen|to call the police||
+p||ans Meer fahren|to go to the seaside||
+p||im Urlaub sein|to be on holiday||
+p||(einen) Urlaub machen|to go on holiday / to take a holiday||
+p||nach dem Weg fragen|to ask for directions||
+p||im Hotel einchecken|to check in at the hotel||
+p||an der Haltestelle warten|to wait at the bus stop||
+p||mit dem Zug ankommen|to arrive by train||
+p||mit dem Flugzeug ankommen|to arrive by plane||
+#13|Studium & Arbeit
+n|der|Kurs|course||
+n|der|Fehler|mistake / error||
+n|der|Bachelor|bachelor's degree||
+n|der|Unterricht|lessons / classes / teaching||
+n|der|Stundenplan|timetable / class schedule||
+n|die|Klasse|class / grade (school year)||
+n|die|Note|grade / mark||
+n|die|Dauer|duration||
+n|die|Promotion|doctorate / PhD||In German "Promotion" means doctorate, not a job promotion (that is: die Beförderung).
+n|die|Klassenfahrt|class trip / school trip||
+n|das|Fach|(school) subject||
+n|das|Zeugnis|report card / certificate||
+n|das|Ergebnis|result||
+n|das|Abitur|school-leaving exam (A-levels / high-school diploma)||
+n|das|Praktikum|internship / work placement||
+n|der|Dozent|lecturer||
+n|der|Professor|professor||
+n|das|Arbeitsblatt|worksheet||The screenshot puts it under Der – the correct article is das (das Blatt).
+n|der|Fragebogen|questionnaire / survey||
+n|der|Schulabschluss|school-leaving qualification||
+n|die|Ausbildung|vocational training / apprenticeship||
+n|die|Realschule|secondary school (Realschule, up to grade 10)||
+n|die|Berufsschule|vocational school||
+n|die|Universität|university||
+n|die|Studiengebühr|tuition fee||
+n|das|Semester|semester / term||
+n|das|Schulsystem|school system||
+n|das|Gymnasium|grammar school (up to the Abitur)||
+n|die|Physik|physics||
+n|die|Chemie|chemistry||
+n|die|Biologie|biology||
+n|die|Literatur|literature||
+n|die|Geschichte|history / story||
+n|die|Mathematik|mathematics||
+n|die|Kunst|art||
+n|die|Informatik|computer science / IT||
+n|die|Religion|religion||
+n|die|Erdkunde|geography (school subject)||
+n|die|Sozialkunde|social studies||
+n|der|Sport|sport / PE||
+n|die|Journalistik|journalism||
+n|die|Geographie|geography||
+n|die|Wissenschaft|science||
+n|die|Medienwissenschaft|media studies||
+n|der|Job/Beruf|job / profession||
+n|der|Kollege|colleague (male)||
+n|der|Betrieb|company / business / firm||
+n|der|Angestellte|employee (male)|ein Angestellter = an employee|
+n|der|Arbeitsplatz|workplace / job||
+n|die|Firma|company / firm||
+n|die|Fabrik|factory||
+n|die|Stelle|job / position||
+n|die|Bewerbung|(job) application||
+n|die|Berufserfahrung|work experience||
+n|das|Passbild|passport photo||
+n|das|Passfoto|passport photo||
+n|das|Seminar|seminar||
+n|das|Geschäft|shop / business||
+n|das|Unternehmen|company / enterprise||
+n|der|Stundenlohn|hourly wage||
+n|der|Arbeitsablauf|workflow / work process||
+n|der|Abendkurs|evening course / evening class||
+n|der|Sprachkurs|language course||
+n|der|Weiterbildungskurs|further training course||
+n|die|Arbeitsschicht|work shift||
+n|die|Arbeitssuche|job search||
+n|die|Berufschance|career opportunity / job prospect||
+n|die|Voraussetzung|requirement / prerequisite||
+n|die|Arbeitsbedingung|working condition||
+n|das|Gehalt|salary||
+n|das|Jobangebot|job offer||
+n|das|Arbeitsklima|working atmosphere||
+n|das|Einkommen|income||
+n|die|Weiterbildungsmöglichkeiten|further training opportunities||Plural – singular: die Weiterbildungsmöglichkeit
+v||lernen|to learn / to study||
+v||bestehen|to pass (an exam)|eine Prüfung bestehen = to pass an exam|
+v||studieren|to study (at university)||
+v||schaffen|to manage (to do) / to create|Ich schaffe das! = I can do it!|
+v||unterrichten|to teach||
+v||reparieren|to repair||
+v||jobben|to do odd jobs / to work part-time||
+v||verdienen|to earn||
+v||führen|to lead / to run (a business)||
+v||gründen|to found / to set up (a company)||Not "reasons": der Grund / die Gründe = reason(s).
+v||herstellen|to produce / to manufacture||
+v||nachweisen|to prove / to provide evidence||
+v||organisieren|to organise||
+v||nachholen|to catch up on / to make up for||
+v||nachfragen|to ask / to inquire (again)||
+v||fortbilden|to train further / to do further training||
+v||erziehen|to bring up / to educate||
+v||abschließen|to complete / to finish (also: to lock)||
+a||privat|private||
+a||staatlich|state / state-run (government)||
+a||städtisch|municipal / city||
+a||flexibel|flexible||
+a||aktuell|current / up to date||
+a||kontrolliert|checked / controlled||
+a||verpflichtet|obliged / required||
+a||organisiert|organised||
+a||garantiert|guaranteed||
+a||betrieblich|in-house / company (operational)||
+a||regelmäßig|regular / regularly||
+a||erforderlich|required / necessary||
+a||arbeitslos|unemployed||
+a||angestellt|employed||
+a||berufstätig|working / in employment||The screenshot spells it "berufsstätig" – correct: berufstätig.
+a||selbstständig|self-employed / independent||
+a||arbeitssuchend|looking for work||
+a||weitergebildet|further trained / qualified further||
+p||zur Schule gehen|to go to school||
+p||Tests schreiben|to write tests||
+p||einen Abschluss machen|to get a qualification / a degree||
+p||Schulabschlüsse nachholen|to catch up on school qualifications||
+p||Schuluniform tragen|to wear a school uniform||
+p||Hausaufgaben machen|to do homework||
+p||Studium abschließen|to finish one's studies / to graduate||
+p||eine Aufnahmeprüfung machen|to take an entrance exam||
+p||Haare schneiden|to cut hair||
+p||Kunden bedienen|to serve customers||
+p||im Restaurant bedienen|to wait tables in a restaurant||
+p||(schwer) kranken Menschen helfen|to help (seriously) ill people||
+p||im Büro arbeiten|to work in an office||
+p||im Kaufhaus arbeiten|to work in a department store||
+p||im Krankenhaus arbeiten|to work in a hospital||
+p||auf Babys/Kinder aufpassen|to look after babies / children||
+p||auf dem Bauernhof mithelfen|to help out on the farm||
+#14|Mixed
+# Wohnen
+n|der|Flur|hallway / corridor||
+n|der|Spiegel|mirror||
+n|der|Aufzug|lift / elevator||
+n|der|Hausmeister|caretaker / building manager||
+n|der|Mietvertrag|rental contract / lease||
+n|die|Klingel|doorbell||
+n|die|Treppe|stairs / staircase||
+n|die|Stiege|stairs (southern German / Austrian)||
+n|die|Reparatur|repair||
+n|die|Dachterrasse|roof terrace||
+n|das|Bild|picture||
+n|das|Besteck|cutlery|Besteck = cutlery (knife, fork, spoon) · Geschirr = crockery / dishes (plates, cups)|
+n|das|Geschirr|dishes / crockery||
+n|das|Dach|roof||
+# Essen und Trinken
+n|der|Reis|rice||
+n|der|Mais|corn / maize||
+n|der|Obstsaft|fruit juice||
+n|der|Fleischsalat|meat salad||
+n|der|Schokokuchen|chocolate cake||
+n|die|Linse|lentil|In Urdu: daal|
+n|die|Kanne|pot / jug (teapot, coffee pot)||
+n|die|Bohne|bean||
+n|die|Bratwurst|fried sausage / bratwurst||
+n|die|Untertasse|saucer|The small plate you put a cup on.|
+n|das|Obst|fruit||
+n|das|Gemüse|vegetables||
+n|das|Müsli|muesli / cereal||
+n|das|Getränk|drink||
+n|das|Getreide|grain / cereal (crop)||
+# Post und Bank
+n|der|Vertrag|contract||
+n|der|Briefkasten|letterbox / mailbox||
+n|die|Post|post / mail / post office||
+n|die|Postkarte|postcard||
+n|die|Briefmarke|stamp||
+n|die|Überweisung|bank transfer||
+n|das|Paket|parcel / package||
+n|das|Päckchen|small parcel / packet||
+n|das|Bargeld|cash||
+n|das|Passwort|password||
+n|das|Bankkonto|bank account||
+# Mixed nouns
+n|der|Anzug|suit (men's)||
+n|der|Ärger|trouble / annoyance||
+n|der|Lärm|noise||
+n|der|Ausländer|foreigner||
+n|der|Bauernhof|farm||
+n|die|Agentur|agency||
+n|die|Angabe|detail / information (given, e.g. on a form)||
+n|die|Aushilfe|temporary help / temp worker||
+n|die|Abteilung|department||
+n|die|Betreuung|care / supervision||
+n|das|Ding|thing||
+n|das|Gerät|device / appliance||
+n|das|Gesetz|law||
+n|das|Bedürfnis|need||
+n|der|Feiertag|public holiday||
+n|der|Ratschlag|(piece of) advice||
+n|der|Schmuck|jewellery||
+n|der|Rundfunk|broadcasting / radio||
+n|der|Bürgermeister|mayor||
+n|die|Feier|celebration / party||
+n|die|Tätigkeit|activity / job (task)||
+n|die|Beziehung|relationship||
+n|die|Bevölkerung|population||
+n|das|Gefühl|feeling||
+n|das|Mitglied|member||
+n|das|Gegenteil|opposite||
+n|das|Parlament|parliament||
+n|das|Kraftfahrzeug|motor vehicle|Short form: das Kfz|
+v||abbiegen|to turn (left / right)||
+v||achten|to pay attention (to) / to respect|auf den Verkehr achten = to pay attention to the traffic|
+v||ärgern|to annoy|sich ärgern = to be annoyed|
+v||aufgeben|to give up / to post (a parcel)||
+v||ausschalten|to switch off||
+v||bedeuten|to mean||
+v||bedienen|to serve / to operate (a machine)||
+v||beobachten|to observe / to watch||
+v||besitzen|to own||
+v||besorgen|to get / to buy (something you need)||
+v||besprechen|to discuss||
+v||sich bewerben|to apply (for a job)||
+v||einfallen|to occur to (an idea)|Mir fällt etwas ein. = Something occurs to me.|
+v||einrichten|to furnish / to set up||
+v||eintreten|to enter / to join||
+v||empfangen|to receive / to welcome||
+v||entdecken|to discover||
+v||entscheiden|to decide||
+v||entwickeln|to develop||
+v||erhalten|to receive / to get||
+v||erledigen|to take care of / to get done||
+v||fliehen|to flee / to escape||
+v||fordern|to demand||
+v||fördern|to support / to promote / to fund||
+v||genehmigen|to approve / to permit||
+v||sich gewöhnen|to get used (to)|sich an etwas gewöhnen = to get used to something|
+v||herrschen|to rule / to prevail|Es herrscht Ruhe. = It is quiet.|
+v||herunterladen|to download||
+v||hinstellen|to put (down) / to place||
+v||kämpfen|to fight||
+v||sich kümmern|to take care (of) / to look after|sich um die Kinder kümmern = to look after the children|
+v||leiten|to lead / to manage||
+v||liefern|to deliver||
+v||löschen|to delete / to put out (a fire)||
+v||mitarbeiten|to work on / to cooperate||
+v||nachdenken|to think (about) / to reflect||
+v||probieren|to try / to taste||
+v||prüfen|to check / to test||
+v||regeln|to regulate / to sort out||
+v||regieren|to govern / to rule||
+v||schenken|to give (as a present)||
+v||sorgen|to take care (of) / to ensure|für die Familie sorgen = to provide for the family|
+v||streichen|to paint / to spread / to cross out||
+v||teilen|to share / to divide||
+v||übernehmen|to take over / to take on||
+v||überraschen|to surprise||
+v||unterstützen|to support||
+v||sich verändern|to change||
+v||verbessern|to improve / to correct||
+v||verbieten|to forbid / to ban||
+v||sich verhalten|to behave||
+v||verhindern|to prevent||
+v||verlangen|to demand / to ask for||
+v||verlassen|to leave||
+v||versorgen|to supply / to provide for / to look after||
+v||vorbereiten|to prepare||
+v||vorschlagen|to suggest||
+v||wegfahren|to drive away / to go away||
+v||wegwerfen|to throw away||
+v||widersprechen|to contradict||
+v||zusammenleben|to live together||
+v||zuschauen|to watch||
+v||zustimmen|to agree||
+a||abhängig|dependent||
+a||ängstlich|anxious / fearful||
+a||ärgerlich|annoying / annoyed||
+a||ausländisch|foreign||
+a||ausschließlich|exclusively / only||
+a||besetzt|occupied / taken / busy (phone line)||
+a||besonders|especially / particularly||
+a||breit|wide / broad||
+a||dauernd|constantly / all the time||
+a||demokratisch|democratic||
+a||einzeln|single / individual / separately||
+a||elegant|elegant||
+a||eng|narrow / tight||
+a||bunt/farbig|colourful||
+a||ernst|serious||
+a||fest|firm / fixed / solid||
+a||finanziell|financial||
+a||freiwillig|voluntary||
+a||friedlich|peaceful||
+a||furchtbar|terrible / awful||
+a||gemütlich|cosy / comfortable||
+a||genehm|convenient / acceptable|Ist Ihnen der Termin genehm? = Does the appointment suit you?|
+a||gespannt|eager / excited (to know)|Ich bin gespannt. = I can't wait to see.|
+a||gründlich|thorough||
+a||häufig|frequent / often||
+a||höflich|polite||
+a||klassisch|classical / classic||
+a||komplett|complete||
+a||mündlich|oral / spoken||
+a||neugierig|curious / nosy||
+a||niedrig|low||
+a||schriftlich|written / in writing||
+a||liberal|liberal||
+a||monatlich|monthly||
+a||nah|near / close||
+a||nämlich|namely / you see (because)|Ich komme nicht, ich bin nämlich krank. = I'm not coming – you see, I'm ill.|
+a||offiziell|official||
+a||östlich|eastern / east of||
+a||politisch|political||
+a||regional|regional||
+a||schick|smart / stylish||
+a||schrecklich|terrible / horrible||
+a||sozial|social||
+a||stolz|proud||
+a||streng|strict||
+a||typisch|typical||
+a||ungewöhnlich|unusual||
+p||besetzt sein|to be occupied / to be busy (phone line)||
+p||Trinkgeld geben|to give a tip||
+p||viel Geld ausgeben|to spend a lot of money||
+p||die Lieferung schicken|to send the delivery||
+p||die Kleidung tragen|to wear the clothes||
+p||die Kleidung wechseln|to change clothes||
+p||online bestellen|to order online||
+p||online einkaufen|to shop online||
+p||Hunger haben|to be hungry||
+p||Durst haben|to be thirsty||
+p||Geld einzahlen|to pay in money (deposit)||
+p||Geld überweisen|to transfer money||
+p||die Verträge kündigen|to cancel the contracts||
+p||eine Datei speichern|to save a file||
+p||eine Datei herunterladen|to download a file||
+p||die Homepages anklicken|to click on the homepages||
+#15|Word Opposites
+# x|pos|artA|German A|meaning A|artB|German B|meaning B|note
+x|n|die|Gesundheit|health|die|Krankheit|illness / disease|
+x|n|die|Vergangenheit|past|die|Zukunft|future|
+x|n|das|Glück|luck / happiness|das|Pech/Unglück|bad luck / misfortune|Pech = bad luck, Unglück = misfortune / accident
+x|n|der|Vorteil|advantage|der|Nachteil|disadvantage|
+x|n|die|Erwachsenen|adults|die|Kinder|children|Both plural
+x|n|die|Zusage|acceptance / confirmation|die|Absage|refusal / cancellation|
+x|n|der|Überfluss|abundance / surplus|die|Knappheit/Mangel|shortage / lack|der Mangel, die Knappheit
+x|n|der|Erfolg|success|der|Misserfolg|failure|
+x|n|der|Freund|friend|der|Feind/Gegner|enemy / opponent|Feind = enemy, Gegner = opponent
+x|n|die|Fröhlichkeit|cheerfulness / happiness|die|Traurigkeit|sadness|
+x|n|die|Heirat|marriage|die|Scheidung|divorce|
+x|n|der|Reichtum|wealth / riches|die|Armut|poverty|
+x|n|der|Mut|courage|die|Angst|fear|
+x|n|die|Hoffnung|hope|die|Verzweiflung|despair|
+x|n|das|Vertrauen|trust|der|Zweifel|doubt|
+x|n|die|Schönheit|beauty|die|Hässlichkeit|ugliness|
+x|n|die|Sicherheit|safety / security|die|Gefährlichkeit|danger / dangerousness|
+x|n|die|Anwesenheit|presence|die|Abwesenheit|absence|
+x|n|die|Schwierigkeit|difficulty|die|Leichtigkeit|ease / easiness|
+x|n|die|Berufstätigkeit|employment / working life|die|Arbeitslosigkeit|unemployment|
+x|v||lieben|to love||hassen|to hate|
+x|v||suchen|to search / to look for||finden|to find|
+x|v||gewinnen|to win||verlieren|to lose|
+x|v||flüstern|to whisper||schreien|to shout / to scream|
+x|v||fragen|to ask||antworten|to answer|
+x|v||lachen|to laugh||weinen|to cry|
+x|v||leben|to live||sterben|to die|
+x|v||eingehen|to come in / to be received (mail, money)||ausgehen|to go out|"To go inside" is usually hineingehen / reingehen.
+x|v||erlauben|to allow||verbieten|to forbid|
+x|v||verteidigen|to defend||angreifen|to attack|
+x|v||bauen|to build||zerstören|to destroy|
+x|v||freilassen|to release / to set free||festnehmen|to arrest|
+x|v||zusagen|to accept (an invitation) / to confirm||absagen|to cancel / to decline|
+x|v||erheben|to raise / to lift||senken|to lower|
+x|v||erinnern|to remember / to remind||vergessen|to forget|sich erinnern = to remember, jemanden erinnern = to remind someone
+x|a||trocken|dry||nass|wet|
+x|a||stark|strong||schwach|weak|
+x|a||sauber|clean||schmutzig|dirty|
+x|a||früh|early||spät|late|
+x|a||fern|far / distant||nah|near / close|
+x|a||regelmäßig|regular||unregelmäßig|irregular|
+x|a||deutlich|clear / clearly||undeutlich|unclear / indistinct|
+x|a||geduldig|patient||ungeduldig|impatient|
+x|a||möglich|possible||unmöglich|impossible|
+x|a||angenehm|pleasant||unangenehm|unpleasant|
+x|a||bekannt/berühmt|well-known / famous||unbekannt|unknown|bekannt = well-known, berühmt = famous
+x|a||beliebt|popular||unbeliebt|unpopular|
+x|a||vorsichtig|careful||unvorsichtig|careless|
+x|a||freiwillig|voluntary||unfreiwillig|involuntary / forced|
+x|a||abhängig|dependent||unabhängig|independent|
+#16|Word Synonyms
+y|n|die|Tat|deed / act|die|Aktivität|activity|
+y|n|der|Gedanke|thought / idea|die|Idee|idea|
+y|n|der|Abschluss|end / completion|das|Ende|end|
+y|n|der|Bedarf|need / demand|das|Bedürfnis|need|
+y|n|die|Kenntnis|knowledge|das|Wissen|knowledge|
+y|n|der|Lohn|wage / pay|das|Gehalt|salary|
+y|n|der|Urlaub|holiday / vacation|die|Ferien|holidays / vacation|der Urlaub is singular, die Ferien is plural
+y|n|die|Information|information|die|Auskunft|information|
+y|n|der|Ursprung|origin|die|Herkunft|origin / background|
+y|n|der|Geldbeutel|wallet / purse|das|Portemonnaie|wallet / purse|
+y|v||tun|to do||machen|to do / to make|
+y|v||meinen|to mean / to think||bedeuten|to mean|
+y|v||schicken|to send||absenden|to send (off)|
+y|v||erlauben|to allow||gestatten|to permit / to allow|
+y|v||probieren|to try||versuchen|to try|
+y|v||beraten|to advise||empfehlen|to recommend|
+y|v||brechen|to break||reißen|to tear / to rip|
+y|v||bekommen|to get / to receive||erhalten|to receive|
+y|v||reinigen|to clean||sauber machen|to clean|
+y|v||sich beschweren|to complain||sich beklagen|to complain|
+y|a||kalt|cold||kühl|cool|
+y|o||jetzt|now||nun|now|
+y|a||klug|clever / smart||schlau|clever / smart|
+y|a||bunt|colourful||farbig|coloured / colourful|
+y|a||lustig|funny||spaßig|funny / amusing|
+y|a||klein|small||winzig|tiny|
+y|a||einsam|lonely||allein|alone|
+y|a||freundlich|friendly||höflich|polite|
+y|o||zusammen|together||gemeinsam|together / jointly|
+y|o||manchmal|sometimes||ab und zu|now and then|

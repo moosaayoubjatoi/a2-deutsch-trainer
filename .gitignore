@@ -1,0 +1,16 @@
+data/
+My_Description.md
+__pycache__/
+*.pyc
+.vercel/
+Reset Local Password.bat
+/*.png
+/*.jpg
+/*.jpeg
+reset_password.py
+HISTORY.md
+source/*-original-notes.txt
+source/design-backup/
+source/*-missed-meanings.*
+source/screens/
+source/view/
