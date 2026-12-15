@@ -32,6 +32,13 @@ focused on remembering words **quickly**: every answer is timed.
 - **Interface:** light and dark mode, works on mobile, German pronunciation with the browser's German voice,
   keyboard shortcuts.
 
+## Words I hadn't explained in my notes
+
+Many words in my A2 notes had no English meaning written next to them. Each one got its general dictionary meaning,
+checked against the topic it was written under (for example *bedeckt* in the weather lesson = "overcast").
+The full list, grouped by lesson, plus a table of meanings in my notes that were wrong and got fixed:
+**[source/A2-missed-meanings.md](source/A2-missed-meanings.md)** (285 words).
+
 ## Tech
 
 - Vanilla **HTML, CSS and JavaScript**, with no framework and no build step.
